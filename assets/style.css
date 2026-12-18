@@ -1,0 +1,204 @@
+
+/* =========================================
+   CAMPUSGPT — PREMIUM DARK UI
+========================================= */
+
+:root {
+    --bg: #090b18;
+    --panel: #14172b;
+    --panel-light: #1c2040;
+    --purple: #8b5cf6;
+    --violet: #a78bfa;
+    --cyan: #22d3ee;
+    --white: #f8fafc;
+    --muted: #9ca3af;
+}
+
+/* Main application background */
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 10% 0%, #31205a 0%, transparent 35%),
+        radial-gradient(ellipse at 90% 10%, #142b55 0%, transparent 30%),
+        var(--bg);
+    color: var(--white);
+}
+
+/* Main content spacing */
+
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #111329 0%,
+        #17152d 55%,
+        #111827 100%
+    );
+    border-right: 1px solid rgba(167, 139, 250, 0.18);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #ddd6fe;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    letter-spacing: -0.7px;
+}
+
+
+/* Headings */
+
+h1, h2, h3 {
+    letter-spacing: -0.7px;
+}
+
+h1 {
+    font-weight: 800 !important;
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #c4b5fd,
+        #67e8f9
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+
+/* Buttons */
+
+.stButton > button {
+    border: 1px solid rgba(167, 139, 250, 0.35);
+    border-radius: 12px;
+    background: linear-gradient(
+        110deg,
+        #6d28d9,
+        #8b5cf6
+    );
+    color: white;
+    font-weight: 650;
+    min-height: 42px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 18px rgba(139, 92, 246, 0.18);
+}
+
+.stButton > button:hover {
+    border-color: #c4b5fd;
+    background: linear-gradient(
+        110deg,
+        #7c3aed,
+        #a78bfa
+    );
+    transform: translateY(-2px);
+    box-shadow: 0 7px 25px rgba(139, 92, 246, 0.35);
+}
+
+/* Chat message containers */
+
+[data-testid="stChatMessage"] {
+    background: rgba(28, 32, 64, 0.75);
+    border: 1px solid rgba(167, 139, 250, 0.16);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 5px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* Chat input */
+
+[data-testid="stChatInput"] {
+    border: 1px solid rgba(167, 139, 250, 0.4);
+    border-radius: 18px;
+    background: rgba(20, 23, 43, 0.95);
+    box-shadow: 0 0 22px rgba(139, 92, 246, 0.12);
+}
+
+/* File uploader */
+
+[data-testid="stFileUploader"] {
+    background: rgba(139, 92, 246, 0.07);
+    border: 1px dashed rgba(167, 139, 250, 0.55);
+    border-radius: 16px;
+    padding: 12px;
+}
+
+/* Metrics */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        rgba(139, 92, 246, 0.16),
+        rgba(34, 211, 238, 0.06)
+    );
+    border: 1px solid rgba(167, 139, 250, 0.2);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+/* Expanders */
+
+[data-testid="stExpander"] {
+    background: rgba(28, 32, 64, 0.55);
+    border: 1px solid rgba(167, 139, 250, 0.2);
+    border-radius: 14px;
+}
+
+/* Select boxes and text inputs */
+
+.stTextInput input,
+.stSelectbox [data-baseweb="select"],
+.stTextArea textarea {
+    background-color: #171a32;
+    border-radius: 10px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: rgba(167, 139, 250, 0.18);
+}
+
+/* Captions */
+
+[data-testid="stCaptionContainer"] {
+    color: #a5b4c9;
+}
+
+/* Success messages */
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: #090b18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #6d5a9c;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a78bfa;
+}

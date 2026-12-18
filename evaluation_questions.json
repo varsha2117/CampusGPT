@@ -1,0 +1,36 @@
+
+[
+    {
+        "question": "What is Campus LAN Messenger with Groups?",
+        "source": "cn rep (6).pdf",
+        "relevant_pages": [2, 3],
+        "expected_keywords": [
+            "real-time",
+            "communication",
+            "students",
+            "faculty",
+            "staff"
+        ],
+        "expected_answer": "Campus LAN Messenger with Groups is a real-time communication system designed for students, faculty and staff. It supports messaging and group communication over a local area network."
+    },
+    {
+        "question": "Which protocols are used in this project?",
+        "source": "cn rep (6).pdf",
+        "relevant_pages": [2, 5],
+        "expected_keywords": [
+            "TCP/IP"
+        ],
+        "expected_answer": "The project uses TCP/IP protocols for communication and reliable data transfer."
+    },
+    {
+        "question": "What is the purpose of TCP/IP protocols in this project?",
+        "source": "cn rep (6).pdf",
+        "relevant_pages": [2, 3, 10],
+        "expected_keywords": [
+            "transfer",
+            "reliable",
+            "messages"
+        ],
+        "expected_answer": "TCP/IP protocols support reliable, low-latency and secure message delivery during real-time data transfer using socket programming."
+    }
+]
